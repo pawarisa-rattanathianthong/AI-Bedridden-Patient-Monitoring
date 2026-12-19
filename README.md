@@ -214,4 +214,16 @@ Screenshots from the original research prototype.
 ### Alert System
 
 ![Alert System](docs/images/alert_system.jpeg)
-![Alert System](alert_system.jpeg)
+
+## Research and Competition
+
+### National Software Contest (NSC 2026)
+
+- 28th National Software Contest
+- Region: Western Thailand
+- Level: University
+- Category: Software for Health, People with Disabilities, and Older Adults
+- Project ID: 28P13W01466
+- Role: Team Leader
+- Achievement: Passed the proposal selection round
+- Project funding: 2,000 THB
