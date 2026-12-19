@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patient Monitoring System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Patient Monitoring System</h1>
+        <p>ระบบตรวจจับท่าทางการพลิกตัวของผู้ป่วยติดเตียงด้วยปัญญาประดิษฐ์</p>
+        <p>Academic research prototype — not for clinical use</p>
+    </header>
+
+    <main>
+
+        <div class="monitoring-layout">
+
+            <section id="camera-section">
+
+                <div class="camera-header">
+
+                    <h2>Live Camera Monitoring</h2>
+
+                    <div id="patient-detection-indicator"
+                         class="detection-unknown">
+
+                        <span id="patient-detection-text">
+                            Waiting...
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <img src="{{ url_for('video_feed') }}"
+                     alt="Live Camera Feed"
+                     id="camera-feed">
+
+            </section>
+
+            <section class="posture-chart-section">
+
+                <h2>Real-time Posture Timeline</h2>
+
+                <div class="chart-container">
+                    <canvas id="postureChart"></canvas>
+                </div>
+
+            </section>
+
+        </div>
+
+        <div class="posture-layout">
+
+            <section id="posture-section">
+
+                <div class="posture-header">
+
+                    <h2>Posture Detection</h2>
+
+                    <div id="current-posture-indicator"
+                         class="posture-unknown">
+
+                        <span id="current-posture-text">
+                            Waiting for detection...
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <p>Current Posture:
+                    <span id="current-posture">
+                        Waiting...
+                    </span>
+                </p>
+
+            </section>
+
+            <section id="timer-section">
+
+                <h2>Posture Duration</h2>
+
+                <p>Time in Current Posture:
+                    <span id="posture-timer">0 seconds</span>
+                </p>
+
+            </section>
+
+            <section id="last-change-section">
+
+                <h2>Last Posture Change</h2>
+
+                <p>Last Change:
+                    <span id="last-posture-change">
+                        No posture change yet
+                    </span>
+                </p>
+
+            </section>
+
+            <section id="reposition-count-section">
+
+                <h2>Reposition Count</h2>
+
+                <p>Total Reposition:
+                    <span id="reposition-count">0</span> times
+                </p>
+
+            </section>
+
+            <section id="history-section">
+
+                <h2>Posture History</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Count</th>
+                            <th>Posture</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="posture-history-body">
+                        <tr>
+                            <td colspan="3">No posture history yet</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </section>
+
+            <section id="alert-section">
+
+                <div class="alert-header">
+
+                    <h2>Patient Alert</h2>
+
+                    <button id="alert-sound-button" type="button">
+                        Enable Alert Sound
+                    </button>
+
+                </div>
+
+                <p id="alert-sound-status" style="display:none;">
+                    Alert sound is disabled
+                </p>
+
+                <p>Alert Status:
+                    <span id="alert-message">No alerts</span>
+                </p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+
+</body>
+
+</html>
