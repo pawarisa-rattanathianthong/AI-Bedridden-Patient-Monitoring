@@ -104,3 +104,89 @@ validated medical device.
 Pawarisa Rattanathianthong
 
 Computer Science, Silpakorn University
+
+## System Architecture
+
+For more information about the machine learning pipeline
+and application architecture, see:
+
+[System Architecture](docs/architecture.md)
+
+## Installation Guide
+
+### Prerequisites
+
+- Python
+- Git
+- Webcam or video input
+- Compatible trained machine learning model
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/pawarisa-rattanathianthong/AI-Bedridden-Patient-Monitoring.git
+
+cd AI-Bedridden-Patient-Monitoring
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment on Windows Command Prompt:
+
+```cmd
+.venv\Scripts\activate.bat
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Dependency compatibility has not yet been verified in a clean
+environment. A compatible environment is required to load
+the original trained model.
+
+### 4. Prepare the Trained Model
+
+Place the authorized trained model in:
+
+```text
+models/Original_RF_200.pkl
+```
+
+Research datasets and trained model files are not publicly
+distributed due to research privacy and publication considerations.
+
+Only load trusted model files.
+
+### 5. Run the Application
+
+From the repository root:
+
+```bash
+python app/app.py
+```
+
+### 6. Open the Dashboard
+
+```text
+http://127.0.0.1:1000
+```
+
+## Project Status
+
+Academic research prototype.
+
+- Image preprocessing
+- Human pose estimation
+- Machine learning classification
+- Real-time posture monitoring
+- Web-based monitoring dashboard
+
+This prototype is not intended for clinical use without
+further validation.
