@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Private research data
+data/
+datasets/
+raw_data/
+volunteer_data/
+
+# Trained models
+models/
+*.pkl
+*.joblib
+*.pt
+*.h5
+*.keras
+
+# Experiment outputs
+outputs/
+portfolio_outputs/
+results/
+logs/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Secrets
+.env
+.env.*
+!.env.example
+*recovery-codes*
+
+# Operating system
+.DS_Store
+Thumbs.db
