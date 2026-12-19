@@ -197,20 +197,21 @@ Screenshots from the original research prototype.
 
 ### Monitoring Dashboard
 
-![Monitoring Dashboard](dashboard.jpeg)
+![Monitoring Dashboard](docs/images/dashboard.jpeg)
 
 ### Human Pose Estimation
 
-![Human Pose Estimation](pose_estimation.jpeg)
+![Human Pose Estimation](docs/images/pose_estimation.jpeg)
 
 ### Real-Time Posture Timeline
 
-![Posture Timeline](posture_timeline.jpeg)
+![Posture Timeline](docs/images/posture_timeline.jpeg)
 
 ### Posture Duration and Repositioning Monitoring
 
-![Posture Monitoring](posture_monitoring.jpeg)
+![Posture Monitoring](docs/images/posture_monitoring.jpeg)
 
 ### Alert System
 
+![Alert System](docs/images/alert_system.jpeg)
 ![Alert System](alert_system.jpeg)
