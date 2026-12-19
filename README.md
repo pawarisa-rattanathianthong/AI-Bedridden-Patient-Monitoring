@@ -190,3 +190,27 @@ Academic research prototype.
 
 This prototype is not intended for clinical use without
 further validation.
+
+## System Screenshots
+
+Screenshots from the original research prototype.
+
+### Monitoring Dashboard
+
+![Monitoring Dashboard](dashboard.jpeg)
+
+### Human Pose Estimation
+
+![Human Pose Estimation](pose_estimation.jpeg)
+
+### Real-Time Posture Timeline
+
+![Posture Timeline](posture_timeline.jpeg)
+
+### Posture Duration and Repositioning Monitoring
+
+![Posture Monitoring](posture_monitoring.jpeg)
+
+### Alert System
+
+![Alert System](alert_system.jpeg)
