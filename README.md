@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-An AI-based monitoring system designed to detect bedridden patient 
-postures and repositioning events using computer vision, human pose 
+An AI-based monitoring system designed to detect bedridden patient
+postures and repositioning events using computer vision, human pose
 estimation, machine learning, and on-device processing.
 
-This project was developed as a senior project in Computer Science, 
+This project was developed as a senior project in Computer Science,
 Faculty of Science, Silpakorn University.
 
 ## Objectives
@@ -24,8 +24,10 @@ Faculty of Science, Silpakorn University.
 - Posture classification
 - Repositioning detection
 - Posture timeline visualization
+- Posture duration tracking
 - Repositioning counter
-- Alert notification for prolonged inactivity
+- Repositioning history
+- Alert notification for prolonged periods without repositioning
 
 ## Posture Classification
 
@@ -35,22 +37,31 @@ The system focuses on three primary lying positions:
 - Left Position
 - Right Position
 
-The prototype also represents transitions using a Reposition state.
+The monitoring prototype also represents posture transitions using
+a Reposition state. This state is not an additional trained posture class.
 
 ## Technologies
 
+### Programming and Web Development
+
 - Python
-- OpenCV
-- MediaPipe Pose
-- YOLOv8n
-- Scikit-learn
-- NumPy
-- Pandas
-- Matplotlib
 - Flask
 - HTML
 - CSS
 - JavaScript
+
+### Computer Vision and Machine Learning
+
+- OpenCV
+- MediaPipe Pose
+- YOLOv8n
+- Scikit-learn
+
+### Data Processing and Visualization
+
+- NumPy
+- Pandas
+- Matplotlib
 
 ## Machine Learning Models
 
@@ -59,8 +70,8 @@ The prototype also represents transitions using a Reposition state.
 - Support Vector Machine (SVM)
 - Artificial Neural Network (ANN)
 
-The research compared 13 model configurations across 10 dataset 
-variations, resulting in 130 trained models.
+The research compared 13 model configurations across 10 dataset
+variations, resulting in a total of 130 trained models.
 
 ## Research Workflow
 
@@ -73,44 +84,74 @@ variations, resulting in 130 trained models.
 7. Model evaluation
 8. Real-time monitoring prototype development
 
-## Achievement
-
-- Participant in the 28th National Software Contest (NSC 2026)
-- Western Region, University Level
-- Health, Disability, and Elderly Care Software Category
-- Project ID: 28P13W01466
-- Research development grant: 2,000 THB
-- Role: Team Leader
-
-## Research Status
-
-Additional evaluation on held-out volunteers is planned as part of 
-ongoing research development.
-
-## Privacy and Ethical Considerations
-
-Volunteer images, videos, personal information, and restricted 
-research datasets are not publicly distributed.
-
-This repository serves as a project portfolio and research overview.
-
-## Disclaimer
-
-This system is an academic research prototype, not a clinically 
-validated medical device.
-
-## Developer
-
-Pawarisa Rattanathianthong
-
-Computer Science, Silpakorn University
-
 ## System Architecture
 
 For more information about the machine learning pipeline
 and application architecture, see:
 
 [System Architecture](docs/architecture.md)
+
+## System Screenshots
+
+The following screenshots were captured from a self-demonstration
+of the original research prototype.
+
+### Monitoring Dashboard
+
+![Monitoring Dashboard](docs/images/dashboard(2).jpeg)
+
+
+![Monitoring Dashboard](docs/images/dashboard.jpeg)
+
+Real-time camera monitoring and posture timeline visualization.
+
+### Real-Time Posture Timeline
+
+![Posture Timeline](docs/images/posture_timeline.jpeg)
+
+Visualization of detected posture states over time.
+
+### Posture Duration and Repositioning Monitoring
+
+![Posture Monitoring](docs/images/posture_monitoring.jpeg)
+
+Monitoring of the current posture, posture duration,
+repositioning count, and posture history.
+
+### Patient Alert System
+
+![Alert System](docs/images/alert_system.jpeg)
+
+Automated alert displayed when the configured
+repositioning time threshold is reached.
+
+## Application Demonstration
+
+[Watch Demo Video](docs/demo/bedridden-monitoring-demo.mp4)
+
+The demonstration illustrates:
+
+- Real-time posture monitoring
+- Posture timeline visualization
+- Posture duration tracking
+- Repositioning history
+- Automated alerts
+
+The video has been edited to protect the privacy of other
+individuals and uses a shortened alert interval for demonstration purposes.
+
+## Research and Competition
+
+### National Software Contest (NSC 2026)
+
+- Competition: 28th National Software Contest
+- Region: Western Thailand
+- Level: University
+- Category: Software for Health, People with Disabilities, and Older Adults
+- Project ID: 28P13W01466
+- Role: Team Leader
+- Achievement: Passed the proposal selection round
+- Project Development Grant: 2,000 THB
 
 ## Installation Guide
 
@@ -188,42 +229,35 @@ Academic research prototype.
 - Real-time posture monitoring
 - Web-based monitoring dashboard
 
-This prototype is not intended for clinical use without
-further validation.
+Additional evaluation on held-out volunteers is planned as part
+of ongoing research development.
 
-## System Screenshots
+## Privacy and Ethical Considerations
 
-Screenshots from the original research prototype.
+To protect participant privacy, restricted research datasets,
+volunteer images, videos, and personal information are excluded
+from the intended public distribution of this project.
 
-### Monitoring Dashboard
+The demonstration media uses self-demonstration footage
+and has been edited for privacy.
 
-![Monitoring Dashboard](docs/images/dashboard.jpeg)
+This repository serves as a project portfolio
+and academic research overview.
 
-### Human Pose Estimation
+## Disclaimer
 
-![Human Pose Estimation](docs/images/pose_estimation.jpeg)
+This system is an academic research prototype,
+not a clinically validated medical device.
 
-### Real-Time Posture Timeline
+It is not intended to replace professional medical judgment
+or established patient care procedures.
 
-![Posture Timeline](docs/images/posture_timeline.jpeg)
+## Developer
 
-### Posture Duration and Repositioning Monitoring
+**Pawarisa Rattanathianthong**
 
-![Posture Monitoring](docs/images/posture_monitoring.jpeg)
+Computer Science, Faculty of Science
 
-### Alert System
+Silpakorn University, Thailand
 
-![Alert System](docs/images/alert_system.jpeg)
-
-## Research and Competition
-
-### National Software Contest (NSC 2026)
-
-- 28th National Software Contest
-- Region: Western Thailand
-- Level: University
-- Category: Software for Health, People with Disabilities, and Older Adults
-- Project ID: 28P13W01466
-- Role: Team Leader
-- Achievement: Passed the proposal selection round
-- Project funding: 2,000 THB
+[GitHub Profile](https://github.com/pawarisa-rattanathianthong)
